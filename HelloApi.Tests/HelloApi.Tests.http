@@ -1,0 +1,6 @@
+@HelloApi.Tests_HostAddress = http://localhost:5069
+
+GET {{HelloApi.Tests_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
